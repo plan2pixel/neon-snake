@@ -1,0 +1,17 @@
+{
+  "name": "neon-snake",
+  "version": "2.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Snake in neon, rebuilt for phones with tap-to-turn controls. Made for Tinkerbin.",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview"
+  },
+  "license": "MIT",
+  "devDependencies": {
+    "typescript": "^7.1.2",
+    "vite": "^8.4.4"
+  }
+}
